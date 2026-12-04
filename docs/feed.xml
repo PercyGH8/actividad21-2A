@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://percygh8.github.io/actividad21-2A/feed.xml" rel="self" type="application/atom+xml" /><link href="https://percygh8.github.io/actividad21-2A/" rel="alternate" type="text/html" /><updated>2026-12-04T12:00:32+01:00</updated><id>https://percygh8.github.io/actividad21-2A/feed.xml</id><title type="html">Apuntes de IAW</title><subtitle>Blog de prácticas de Implantación de Aplicaciones Web</subtitle><author><name>Percy Guitens</name></author><entry><title type="html">Publicar un blog estático en Amazon S3</title><link href="https://percygh8.github.io/actividad21-2A/publicar-blog-en-s3" rel="alternate" type="text/html" title="Publicar un blog estático en Amazon S3" /><published>2026-12-04T00:00:00+01:00</published><updated>2026-12-04T00:00:00+01:00</updated><id>https://percygh8.github.io/actividad21-2A/publicar-blog-en-s3</id><content type="html" xml:base="https://percygh8.github.io/actividad21-2A/publicar-blog-en-s3"><![CDATA[<p>En esta práctica publiqué un blog de Jekyll usando <strong>solo Amazon S3</strong> como servidor web, sin CDN ni HTTPS.</p>
+
+<h2 id="pasos-principales">Pasos principales</h2>
+
+<ol>
+  <li>Compilar el sitio en local con <code class="language-plaintext highlighter-rouge">baseurl: ""</code>.</li>
+  <li>Crear el bucket y desactivar el bloqueo de acceso público.</li>
+  <li>Activar el alojamiento de sitios web estáticos.</li>
+  <li>Añadir una política de lectura pública.</li>
+  <li>Subir el contenido de <code class="language-plaintext highlighter-rouge">_site</code>.</li>
+</ol>
+
+<p><img src="/actividad21-2A/assets/img/s3-bucket.png" alt="Bucket de S3 con el sitio subido" /></p>
+
+<blockquote>
+  <p>Lo que más me enseñó: S3 no compila nada, solo entrega los archivos que le subes.</p>
+</blockquote>]]></content><author><name>Percy Guitens</name></author><category term="aws" /><category term="s3" /><category term="jekyll" /><category term="hosting" /><summary type="html"><![CDATA[En esta práctica publiqué un blog de Jekyll usando solo Amazon S3 como servidor web, sin CDN ni HTTPS.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://percygh8.github.io/actividad21-2A/s3-bucket.png" /><media:content medium="image" url="https://percygh8.github.io/actividad21-2A/s3-bucket.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

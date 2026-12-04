@@ -1,0 +1,205 @@
+<!doctype html>
+<html>
+  <head>
+  <title>
+    
+      Publicar un blog estático en Amazon S3 | Apuntes de IAW
+    
+  </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="/actividad21-2A/assets/css/main.css">
+  <link rel="stylesheet" href="/actividad21-2A/assets/css/syntax.css">
+  <!-- Use Atom -->
+  <link type="application/atom+xml" rel="alternate" href="https://percygh8.github.io/actividad21-2A/feed.xml" title="Apuntes de IAW" />
+  <!-- Use RSS-2.0 -->
+  <!--<link href="/actividad21-2A/rss-feed.xml" type="application/rss+xml" rel="alternate" title="Apuntes de IAW | Blog de prácticas de Implantación de Aplicaciones Web"/>
+  //-->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Code+Pro">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Quattrocento+Sans">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script type="text/javascript" async
+    src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML">
+    MathJax.Hub.Config({
+        tex2jax: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']]
+        }
+      });
+  </script>
+  <!-- Google Analytics -->
+  <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+  ga('create', '', 'auto');
+  ga('send', 'pageview');
+</script>
+
+  <!-- Use Jekyll SEO plugin -->
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Publicar un blog estático en Amazon S3 | Apuntes de IAW</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Publicar un blog estático en Amazon S3" />
+<meta name="author" content="Percy Guitens" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="En esta práctica publiqué un blog de Jekyll usando solo Amazon S3 como servidor web, sin CDN ni HTTPS." />
+<meta name="twitter:description" property="og:description" content="En esta práctica publiqué un blog de Jekyll usando solo Amazon S3 como servidor web, sin CDN ni HTTPS." />
+<link rel="canonical" href="https://percygh8.github.io/actividad21-2A/publicar-blog-en-s3" />
+<meta property="og:url" content="https://percygh8.github.io/actividad21-2A/publicar-blog-en-s3" />
+<meta property="og:site_name" content="Apuntes de IAW" />
+<meta property="og:image" content="https://percygh8.github.io/actividad21-2A/s3-bucket.png" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-04T00:00:00+01:00" />
+<meta property="article:modified_time" content="2026-12-04T00:00:00+01:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://percygh8.github.io/actividad21-2A/s3-bucket.png" />
+<meta name="twitter:title" content="Publicar un blog estático en Amazon S3" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Percy Guitens"},"dateModified":"2026-12-04T00:00:00+01:00","datePublished":"2026-12-04T00:00:00+01:00","description":"En esta práctica publiqué un blog de Jekyll usando solo Amazon S3 como servidor web, sin CDN ni HTTPS.","headline":"Publicar un blog estático en Amazon S3","image":"https://percygh8.github.io/actividad21-2A/s3-bucket.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://percygh8.github.io/actividad21-2A/publicar-blog-en-s3"},"url":"https://percygh8.github.io/actividad21-2A/publicar-blog-en-s3"}</script>
+<!-- End Jekyll SEO tag -->
+
+</head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+  <h3 class="header-title">
+    <a href="/actividad21-2A/">Apuntes de IAW</a>
+    <small class="header-subtitle">Blog de prácticas de Implantación de Aplicaciones Web</small>
+    <div class="menu">
+  <nav class="menu-content">
+    
+      <a href="/actividad21-2A/about.html">Sobre mí</a>
+    
+      <a href="/actividad21-2A/writing.html">Apuntes</a>
+    
+      <a href="/actividad21-2A/proyectos.html">Proyectos</a>
+    
+      <a href="/actividad21-2A/contact.html">Contacto</a>
+    
+  </nav>
+  <nav class="social-icons">
+    
+  
+  
+    <a href="https://github.com/PercyGH8" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
+  
+
+  
+  
+    <a href="mailto:pguitensh01@educantabria.es" target="_blank"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+  
+
+  
+  
+    <a href="/actividad21-2A/feed.xml"><i class="fa fa-rss-square" aria-hidden="true"></i></a>
+  
+
+  </nav>
+</div>
+
+  </h3>
+</header>
+
+      <div class="content-container">
+        <h1>
+  Publicar un blog estático en Amazon S3
+</h1>
+
+  <img src="/actividad21-2A/assets/img/s3-bucket.png">
+
+<article>
+  <p>En esta práctica publiqué un blog de Jekyll usando <strong>solo Amazon S3</strong> como servidor web, sin CDN ni HTTPS.</p>
+
+<h2 id="pasos-principales">Pasos principales</h2>
+
+<ol>
+  <li>Compilar el sitio en local con <code class="language-plaintext highlighter-rouge">baseurl: ""</code>.</li>
+  <li>Crear el bucket y desactivar el bloqueo de acceso público.</li>
+  <li>Activar el alojamiento de sitios web estáticos.</li>
+  <li>Añadir una política de lectura pública.</li>
+  <li>Subir el contenido de <code class="language-plaintext highlighter-rouge">_site</code>.</li>
+</ol>
+
+<p><img src="/actividad21-2A/assets/img/s3-bucket.png" alt="Bucket de S3 con el sitio subido" /></p>
+
+<blockquote>
+  <p>Lo que más me enseñó: S3 no compila nada, solo entrega los archivos que le subes.</p>
+</blockquote>
+
+</article>
+
+  <span class="post-date">
+  Publicado el
+  
+  December
+  4th,
+  2026
+  by
+  
+    Percy Guitens
+  
+</span>
+
+
+
+  <div class="post-date">¡Comparte si te ha servido!</div>
+<div class="sharing-icons">
+  <a href="https://twitter.com/intent/tweet?text=Publicar un blog estático en Amazon S3&amp;url=/actividad21-2A/publicar-blog-en-s3" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=/actividad21-2A/publicar-blog-en-s3&amp;title=Publicar un blog estático en Amazon S3" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+</div>
+
+
+
+  <div class="related">
+  <h1 >También te puede interesar:</h1>
+  
+  <ul class="related-posts">
+    
+      
+        
+        
+      
+    
+      
+        
+        
+      
+    
+      
+        
+        
+      
+    
+  </ul>
+</div>
+
+
+
+
+      </div>
+      <footer class="footer">
+  
+  
+  
+    <a href="https://github.com/PercyGH8" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
+  
+
+  
+  
+    <a href="mailto:pguitensh01@educantabria.es" target="_blank"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+  
+
+  
+  
+    <a href="/actividad21-2A/feed.xml"><i class="fa fa-rss-square" aria-hidden="true"></i></a>
+  
+
+  <div class="footer-description"><a href="/actividad21-2A/">Apuntes de IAW | Blog de prácticas de Implantación de Aplicaciones Web by Percy Guitens</a></div>
+</footer>
+
+    </div>
+  </body>
+</html>

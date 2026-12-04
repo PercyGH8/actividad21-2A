@@ -1,0 +1,41 @@
+# Site Build Settings
+baseurl: "/actividad21-2A"
+url: "https://percygh8.github.io"
+# Jekyll-paginate-v2 configuration
+#  pagination:
+#   enabled: true
+#   per_page: 5
+#   permalink: '/page/:num/'
+#   title: ':title - page :num of :max'
+#   limit: 0
+#   sort_field: 'date'
+#   sort_reverse: true
+
+# jekyll-paginate configuration
+paginate:            5
+
+# Build settings
+markdown:            kramdown
+highlighter:         rouge
+permalink:           /:title
+plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
+
+# Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
+title:               'Apuntes de IAW'
+description:         'Blog de prácticas de Implantación de Aplicaciones Web'
+author:              'Percy Guitens'
+
+# RSS 2.0 can be used instead of Atom by uncommenting following two lines
+#feed:
+#  path: rss-feed.xml
+
+exclude:
+  - README.md
+  - LICENSE.md
+  - lagrange.gemspec
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+include:
+  - .nojekyll

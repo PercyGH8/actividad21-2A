@@ -1,0 +1,18 @@
+menu:
+- {name: 'Sobre mí',   url: 'about.html'}
+- {name: 'Apuntes',    url: 'writing.html'}
+- {name: 'Proyectos',  url: 'proyectos.html'}
+- {name: 'Contacto',   url: 'contact.html'}
+
+social:
+- {icon: 'github',     link: 'https://github.com/PercyGH8'}
+- {icon: 'envelope',   link: 'mailto:pguitensh01@educantabria.es'}
+- {icon: 'rss-square', link: '/feed.xml'}
+
+pagination:
+  next_page: 'Más recientes'
+  previous_page: 'Más antiguos'
+
+sharing_button_prompt: '¡Comparte si te ha servido!'
+related_posts: 'También te puede interesar:'
+post_date_prefix: 'Publicado el'

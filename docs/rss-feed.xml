@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Apuntes de IAW</title>
+		<description>Blog de prácticas de Implantación de Aplicaciones Web</description>
+		<link></link>
+		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>Publicar un blog estático en Amazon S3</title>
+				
+					<dc:creator>Percy Guitens</dc:creator>
+				
+				
+					<description>&lt;p&gt;En esta práctica publiqué un blog de Jekyll usando &lt;strong&gt;solo Amazon S3&lt;/strong&gt; como servidor web, sin CDN ni HTTPS.&lt;/p&gt;
+</description>
+				
+				<pubDate>Fri, 04 Dec 2026 00:00:00 +0100</pubDate>
+				<link>https://percygh8.github.io/publicar-blog-en-s3</link>
+				<guid isPermaLink="true">https://percygh8.github.io/publicar-blog-en-s3</guid>
+			</item>
+		
+	</channel>
+</rss>
