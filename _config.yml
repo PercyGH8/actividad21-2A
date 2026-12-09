@@ -1,5 +1,5 @@
 # Site Build Settings
-baseurl: ""
+baseurl: "/actividad21-2A"
 url: "https://percygh8.github.io"
 # Jekyll-paginate-v2 configuration
 #  pagination:
