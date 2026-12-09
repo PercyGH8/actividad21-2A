@@ -1,0 +1,10 @@
+baseurl: ""
+url: ""
+exclude:
+  - README.md
+  - LICENSE.md
+  - lagrange.gemspec
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - docs
