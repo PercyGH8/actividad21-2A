@@ -3,17 +3,17 @@
   <head>
   <title>
     
-      Apuntes de IAW | Blog de prácticas de Implantación de Aplicaciones Web
+      Inicio | Apuntes de IAW
     
   </title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta charset="utf-8">
-  <link rel="stylesheet" href="/actividad21-2A/assets/css/main.css">
-  <link rel="stylesheet" href="/actividad21-2A/assets/css/syntax.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/syntax.css">
   <!-- Use Atom -->
-  <link type="application/atom+xml" rel="alternate" href="https://percygh8.github.io/actividad21-2A/feed.xml" title="Apuntes de IAW" />
+  <link type="application/atom+xml" rel="alternate" href="https://percygh8.github.io/feed.xml" title="Apuntes de IAW" />
   <!-- Use RSS-2.0 -->
-  <!--<link href="/actividad21-2A/rss-feed.xml" type="application/rss+xml" rel="alternate" title="Apuntes de IAW | Blog de prácticas de Implantación de Aplicaciones Web"/>
+  <!--<link href="/rss-feed.xml" type="application/rss+xml" rel="alternate" title="Apuntes de IAW | Blog de prácticas de Implantación de Aplicaciones Web"/>
   //-->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Code+Pro">
@@ -39,21 +39,21 @@
 
   <!-- Use Jekyll SEO plugin -->
   <!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Home | Apuntes de IAW</title>
+<title>Inicio | Apuntes de IAW</title>
 <meta name="generator" content="Jekyll v4.4.1" />
-<meta property="og:title" content="Home" />
+<meta property="og:title" content="Inicio" />
 <meta name="author" content="Percy Guitens" />
 <meta property="og:locale" content="en_US" />
 <meta name="description" content="Blog de prácticas de Implantación de Aplicaciones Web" />
 <meta name="twitter:description" property="og:description" content="Blog de prácticas de Implantación de Aplicaciones Web" />
-<link rel="canonical" href="https://percygh8.github.io/actividad21-2A/" />
-<meta property="og:url" content="https://percygh8.github.io/actividad21-2A/" />
+<link rel="canonical" href="https://percygh8.github.io/" />
+<meta property="og:url" content="https://percygh8.github.io/" />
 <meta property="og:site_name" content="Apuntes de IAW" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Home" />
+<meta name="twitter:title" content="Inicio" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","author":{"@type":"Person","name":"Percy Guitens"},"description":"Blog de prácticas de Implantación de Aplicaciones Web","headline":"Home","name":"Apuntes de IAW","url":"https://percygh8.github.io/actividad21-2A/"}</script>
+{"@context":"https://schema.org","@type":"WebSite","author":{"@type":"Person","name":"Percy Guitens"},"description":"Blog de prácticas de Implantación de Aplicaciones Web","headline":"Inicio","name":"Apuntes de IAW","url":"https://percygh8.github.io/"}</script>
 <!-- End Jekyll SEO tag -->
 
 </head>
@@ -62,18 +62,18 @@
     <div class="container">
       <header class="header">
   <h3 class="header-title">
-    <a href="/actividad21-2A/">Apuntes de IAW</a>
+    <a href="/">Apuntes de IAW</a>
     <small class="header-subtitle">Blog de prácticas de Implantación de Aplicaciones Web</small>
     <div class="menu">
   <nav class="menu-content">
     
-      <a href="/actividad21-2A/about.html">Sobre mí</a>
+      <a href="/about.html">Sobre mí</a>
     
-      <a href="/actividad21-2A/writing.html">Apuntes</a>
+      <a href="/writing.html">Apuntes</a>
     
-      <a href="/actividad21-2A/proyectos.html">Proyectos</a>
+      <a href="/proyectos.html">Proyectos</a>
     
-      <a href="/actividad21-2A/contact.html">Contacto</a>
+      <a href="/contact.html">Contacto</a>
     
   </nav>
   <nav class="social-icons">
@@ -90,7 +90,7 @@
 
   
   
-    <a href="/actividad21-2A/feed.xml"><i class="fa fa-rss-square" aria-hidden="true"></i></a>
+    <a href="/feed.xml"><i class="fa fa-rss-square" aria-hidden="true"></i></a>
   
 
   </nav>
@@ -101,36 +101,25 @@
 
       <div class="content-container">
         
-  <div class="posts-container">
-    <h1>
-      <a href="/actividad21-2A/publicar-blog-en-s3">Publicar un blog estático en Amazon S3</a>
-    </h1>
-    
-      <div class="thumbnail-container">
-        <a href="/actividad21-2A/publicar-blog-en-s3"><img src="/actividad21-2A/assets/img/s3-bucket.png"></a>
-      </div>
-    
-    <p>
-      En esta práctica publiqué un blog de Jekyll usando solo Amazon S3 como servidor web, sin CDN ni HTTPS.
+<div class="home-intro">
+<h2 id="bienvenido-a-mis-apuntes-de-iaw">Bienvenido a mis apuntes de IAW</h2>
 
-Pasos principales
+<p>Aquí documento las prácticas del módulo de <strong>Implantación de Aplicaciones Web</strong>: servidores web, contenedores y despliegue de sitios estáticos.</p>
 
+<ul>
+  <li>Publicaciones sobre <em>hosting</em> y <em>despliegue</em></li>
+  <li>Prácticas con <strong>Jekyll</strong>, <strong>GitHub Pages</strong> y <strong>AWS</strong></li>
+  <li>Enlaces útiles en la sección <a href="/proyectos.html">Proyectos</a></li>
+</ul>
 
-  Compilar el sitio en local con baseurl: "".
-  Crear el bucket y desactivar el bloqueo de acceso público.
-  Activar el alojamiento de sitios web estáticos.
-  Añadir una política de lectura pública.
-  Subir el contenido de ... <a href="/actividad21-2A/publicar-blog-en-s3">Read more</a>
-      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> 04 Dec 2026 - <i class="fa fa-clock-o" aria-hidden="true"></i> 
-  
-  
-    less than 1 minute read
-  
+<hr />
+
+<h3 id="últimas-publicaciones">Últimas publicaciones</h3>
+
+</div>
 
 
-</span>
-    </p>
-  </div>
+
 
 <!-- Pagination links -->
 <div class="pagination">
@@ -157,10 +146,10 @@ Pasos principales
 
   
   
-    <a href="/actividad21-2A/feed.xml"><i class="fa fa-rss-square" aria-hidden="true"></i></a>
+    <a href="/feed.xml"><i class="fa fa-rss-square" aria-hidden="true"></i></a>
   
 
-  <div class="footer-description"><a href="/actividad21-2A/">Apuntes de IAW | Blog de prácticas de Implantación de Aplicaciones Web by Percy Guitens</a></div>
+  <div class="footer-description"><a href="/">Apuntes de IAW | Blog de prácticas de Implantación de Aplicaciones Web by Percy Guitens</a></div>
 </footer>
 
     </div>

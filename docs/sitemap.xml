@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-<loc>https://percygh8.github.io/actividad21-2A/publicar-blog-en-s3</loc>
+<loc>https://percygh8.github.io/publicar-blog-en-s3</loc>
 <lastmod>2026-12-04T00:00:00+01:00</lastmod>
 </url>
 <url>
-<loc>https://percygh8.github.io/actividad21-2A/about</loc>
+<loc>https://percygh8.github.io/about</loc>
 </url>
 <url>
-<loc>https://percygh8.github.io/actividad21-2A/contact</loc>
+<loc>https://percygh8.github.io/contact</loc>
 </url>
 <url>
-<loc>https://percygh8.github.io/actividad21-2A/</loc>
+<loc>https://percygh8.github.io/</loc>
 </url>
 <url>
-<loc>https://percygh8.github.io/actividad21-2A/proyectos</loc>
+<loc>https://percygh8.github.io/proyectos</loc>
 </url>
 <url>
-<loc>https://percygh8.github.io/actividad21-2A/writing</loc>
+<loc>https://percygh8.github.io/writing</loc>
 </url>
 </urlset>

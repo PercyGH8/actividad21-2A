@@ -1,6 +1,12 @@
 ---
 layout: default
 ---
+{% if content != "" %}
+<div class="home-intro">
+{{ content }}
+</div>
+{% endif %}
+
 
 {% for post in paginator.posts %}
   <div class="posts-container">
@@ -13,7 +19,7 @@ layout: default
       </div>
     {% endif %}
     <p>
-      {{ post.content | strip_html | truncate: 350 }} <a href="{{ site.baseurl }}{{ post.url }}">Read more</a>
+      {{ post.content | strip_html | truncate: 350 }} <a href="{{ site.baseurl }}{{ post.url }}">Leer más</a>
       <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> {{ post.date | date_to_string }} - <i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</span>
     </p>
   </div>
