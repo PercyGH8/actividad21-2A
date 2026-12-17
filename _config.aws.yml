@@ -1,5 +1,5 @@
 baseurl: ""
-url: ""
+url: "http://iaw-actividad21-2b-percyguitens.s3-website-us-east-1.amazonaws.com"
 exclude:
   - README.md
   - LICENSE.md
@@ -8,3 +8,7 @@ exclude:
   - Gemfile.lock
   - vendor
   - docs
+  - capturas2A
+  - amplify.yml
+  - ejercicio2B.md
+  - capturas2B

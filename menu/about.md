@@ -21,3 +21,7 @@ Mi código está en [GitHub](https://github.com/PercyGH8) y puedes escribirme po
 ---
 
 > Un sitio estático solo necesita un sitio donde guardar los archivos y algo que los entregue.
+
+Última actualización publicada desde la CLI de AWS.
+
+Última actualización publicada desde la CLI de AWS.

@@ -36,6 +36,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - ejercicio2B.md
+  - capturas2B
 
 include:
   - .nojekyll
