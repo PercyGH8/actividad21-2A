@@ -38,6 +38,8 @@ exclude:
   - vendor
   - ejercicio2B.md
   - capturas2B
+  - ejercicio2B.md
+  - capturas2B
 
 include:
   - .nojekyll
